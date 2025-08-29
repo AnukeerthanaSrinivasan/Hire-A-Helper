@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hire A Helper - Add New Task</title>
+  <link rel="stylesheet" href="AddTask.css">
+</head>
+<body>
+  <div class="header">
+    <div class="header-left">
+      <div class="logo">
+        <div class="logo-icon"></div>
+        Hire A Helper
+      </div>
+    </div>
+    <div class="profile">
+      <div class="profile-pic"></div>
+      <span>user</span>
+    </div>
+  </div>
+
+  <div class="main-container">
+    <div class="sidebar">
+      <div class="sidebar-item"><a href="../Feed/Feed.html">Feed</a></div>
+      <div class="sidebar-item">My Tasks</div>
+      <div class="sidebar-item">
+        Requests
+      </div>
+      <div class="sidebar-item">My Requests</div>
+      <div class="sidebar-item active expandable expanded"><a href="../AddTask/AddTask.html">Add Task</a></div>
+      <div class="sidebar-item"><a href="../Settings/Settings.html">Settings</a></div>
+    </div>
+
+    <div class="content">
+      <div class="task-form-container">
+        <h1 class="form-title">Add New Task</h1>
+        <p class="form-subtitle">Create a task and find someone to help you</p>
+
+        <div class="form-group">
+          <label class="form-label">Task Title</label>
+          <input type="text" class="form-input" placeholder="e.g., Help moving furniture">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Description</label>
+          <textarea class="form-textarea" placeholder="Describe what help you need, any requirements and what you'll provide"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Location</label>
+          <input type="text" class="form-input" placeholder="e.g., 123 Main St, Downtown Road, 13th block, Chennai or specific address">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Start Date</label>
+          <input type="date" class="date-input">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">End Date</label>
+          <input type="date" class="date-input">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Category</label>
+          <select class="form-select">
+            <option>Select a category</option>
+            <option>Moving & Delivery</option>
+            <option>Cleaning</option>
+            <option>Handyman</option>
+            <option>Gardening</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Task Image URL</label>
+          <input type="url" class="form-input" placeholder="Add links to your website, blog, or social media profiles">
+        </div>
+
+        <div class="form-actions">
+          <button class="btn-primary">Post Task</button>
+          <button class="btn-secondary">Cancel</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="AddTask.js"></script>
+</body>
+</html>
